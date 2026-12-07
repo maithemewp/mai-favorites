@@ -4,7 +4,7 @@
  * Plugin Name:     Mai Favorites
  * Plugin URI:      https://bizbudding.com/products/mai-favorites/
  * Description:     Manage and display your favorite external/affiliate links (products/services/etc) on your Mai Theme powered website.
- * Version:         2.4.4
+ * Version:         2.4.5
  * Requires PHP:    8.1
  *
  * Author:          BizBudding
@@ -91,7 +91,7 @@ final class Mai_Favorites_Setup {
 	private function setup_constants() {
 		// Plugin version.
 		if ( ! defined( 'MAI_FAVORITES_VERSION' ) ) {
-			define( 'MAI_FAVORITES_VERSION', '2.4.4' );
+			define( 'MAI_FAVORITES_VERSION', '2.4.5' );
 		}
 
 		// Plugin Folder Path.
