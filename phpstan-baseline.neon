@@ -1,0 +1,43 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Method Mai_Favorites_Setup\:\:more_link_content\(\) should return array but returns string\.$#'
+			identifier: return.type
+			count: 2
+			path: mai-favorites.php
+
+		-
+			message: '#^Method Mai_Favorites_Setup\:\:more_link_text\(\) has invalid return type HTML\.$#'
+			identifier: class.notFound
+			count: 1
+			path: mai-favorites.php
+
+		-
+			message: '#^Method Mai_Favorites_Setup\:\:more_link_text\(\) never returns HTML so it can be removed from the return type\.$#'
+			identifier: return.unusedType
+			count: 1
+			path: mai-favorites.php
+
+		-
+			message: '#^Method Mai_Favorites_Setup\:\:save_meta_box\(\) should return int but empty return statement found\.$#'
+			identifier: return.empty
+			count: 7
+			path: mai-favorites.php
+
+		-
+			message: '#^Method Mai_Favorites_Setup\:\:save_meta_box\(\) should return int but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: mai-favorites.php
+
+		-
+			message: '#^Parameter \#3 \$args of function register_taxonomy expects array\{labels\?\: array\<string\>, description\?\: string, public\?\: bool, publicly_queryable\?\: bool, hierarchical\?\: bool, show_ui\?\: bool, show_in_menu\?\: bool, show_in_nav_menus\?\: bool, \.\.\.\}, array\{exclude_from_search\: true, has_archive\: false, hierarchical\: true, labels\: array\{name\: string, singular_name\: string, search_items\: string, popular_items\: string, all_items\: string, edit_item\: string, update_item\: string, add_new_item\: string, \.\.\.\}, public\: false, rewrite\: false, show_admin_column\: true, show_in_menu\: true, \.\.\.\} given\.$#'
+			identifier: argument.type
+			count: 1
+			path: mai-favorites.php
+
+		-
+			message: '#^Static property Mai_Favorites_Setup\:\:\$instance \(Mai_Favorites_Setup\) in isset\(\) is not nullable\.$#'
+			identifier: isset.property
+			count: 1
+			path: mai-favorites.php
