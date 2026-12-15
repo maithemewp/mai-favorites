@@ -6,6 +6,7 @@
  * Description:     Manage and display your favorite external/affiliate links (products/services/etc) on your Mai Theme powered website.
  * Version:         2.4.5
  * Requires PHP:    8.1
+ * Tested up to:    7.2
  *
  * Author:          BizBudding
  * Author URI:      https://bizbudding.com
